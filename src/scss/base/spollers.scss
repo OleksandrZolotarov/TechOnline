@@ -1,0 +1,68 @@
+.shop-info {
+	// Блок зі спойлерами
+	&.spollers {
+		display: grid;
+		gap: 15px;
+	}
+
+	// Спойлер
+	.spollers__item {
+	}
+
+	// Заголовок спойлера
+	.spollers__title {
+		display: flex;
+		align-items: center;
+		gap: toRem(12);
+		position: relative;
+		color: $white;
+		font-size: toRem(13);
+		font-weight: 600;
+		background-color: black;
+		width: 100%;
+		cursor: default;
+		text-align: left;
+		border: 1px solid #eee;
+		padding: toRem(8) toRem(15);
+		border-radius: toRem(5);
+		position: relative;
+		list-style: none;
+		&::marker,
+		&::-webkit-details-marker {
+			display: none;
+		}
+		&::after {
+			content: "";
+			flex: 0 0 toRem(15);
+			width: toRem(15);
+			height: toRem(15);
+			background: url("@img/UI/icons/apron.svg") 0 0 /100% no-repeat;
+			transition: transform 0.3s;
+		}
+		&._spoller-active {
+			&::after {
+				transform: translate(0px, -1px) rotate(180deg);
+			}
+		}
+		span {
+			color: rgba(162, 166, 176, 1);
+		}
+	}
+
+	// Контент спойлера
+	.spollers__body {
+		position: relative;
+		padding: 0 toRem(20);
+		@include adaptiveValue("top", 20, 10);
+		left: 0;
+		// &::before {
+		// 	content: "";
+		// 	position: absolute;
+		// 	top: -11px;
+		// 	left: 0;
+		// 	width: toRem(23);
+		// 	height: toRem(12);
+		// 	background: url("@img/UI/icons/decor.svg") 0 0 / 100% no-repeat;
+		// }
+	}
+}
