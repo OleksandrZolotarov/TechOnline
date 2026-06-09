@@ -206,11 +206,20 @@
     font-size: toRem(12);
     gap: toRem(10);
 }
-
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 //FRAME========================================================================================================================================================
 [class*="--frame"] {
     position: relative;
-    padding-top: toRem(20);
     overflow: hidden;
     border: toRem(1) solid rgba(202, 205, 216, 1);
     background: rgba(255, 255, 255, 1);
@@ -470,6 +479,7 @@
 
     &__text {
         font-size: toRem(13);
+        line-height: 1.4;
         a {
             color: rgba(1, 86, 255, 1);
             @include underlineHover;
@@ -483,6 +493,8 @@
     }
 
     &__list {
+        display: grid;
+        gap: toRem(9);
     }
 
     &__list-item {
@@ -490,9 +502,6 @@
         font-weight: 600;
         span {
             color: rgba(162, 166, 176, 1);
-        }
-        &:not(:last-child) {
-            margin-bottom: toRem(9);
         }
     }
 
@@ -503,5 +512,117 @@
         > *:not(:last-child) {
             margin-bottom: toRem(10);
         }
+    }
+}
+
+// MINI_CART
+.mini-cart {
+    padding: toRem(24);
+    &__section {
+        &:not(:last-child) {
+            margin-bottom: toRem(20);
+        }
+    }
+    &__title-count {
+        text-align: center;
+        &:not(:last-child) {
+            margin-bottom: toRem(18);
+        }
+    }
+    &__title-count > * {
+        &:not(:last-child) {
+            margin-bottom: toRem(7);
+        }
+    }
+
+    &__title {
+        font-size: toRem(18);
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 0px;
+    }
+
+    &__count {
+        color: $grey;
+        font-size: 12px;
+        letter-spacing: 0px;
+    }
+
+    &__count-number {
+    }
+
+    &__count-text {
+    }
+
+    &__button {
+    }
+
+    &__product {
+        padding: toRem(10) 0 toRem(15) 0;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        column-gap: toRem(7);
+        content: "";
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: -1.5rem;
+            width: calc(100% + 3rem);
+            height: 0.0625rem;
+            background-color: rgb(202, 205, 216);
+        }
+
+        // border-bottom: toRem(1) solid rgba(202, 205, 216, 1);
+    }
+
+    &__product-count {
+    }
+
+    &__product-image {
+    }
+
+    &__product-title {
+    }
+
+    &__product-buttons {
+        align-self: flex-start;
+    }
+
+    &__product-button {
+        &:not(:last-child) {
+            margin-bottom: toRem(5);
+        }
+        will-change: transform;
+        transition: transform 0.3s;
+        @media (any-hover: hover) {
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    &__subtotal {
+    }
+
+    &__subtotal-amount {
+        font-size: toRem(13);
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 0px;
+        text-align: center;
+        color: $grey;
+        span {
+            font-size: toRem(18);
+            color: $mainColor;
+        }
+        margin-bottom: toRem(15);
+    }
+
+    &__subtotal-buttons {
+        display: grid;
+        gap: toRem(7);
     }
 }

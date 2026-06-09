@@ -35,46 +35,48 @@
                     </div>
                     <div class="common__block-content">
                         <!-- Cart buttons -->
-                        <a href="#" class="button button--border button--cart button--hidden">
+                        <button type="button" class="button button--border button--cart button--hidden">
                             <span>Add To Cart</span>
-                        </a>
+                        </button>
 
-                        <a href="#" class="button button--border button--cart button--visible">
+                        <button type="button" class="button button--border button--cart button--visible">
                             <span>Add To Cart</span>
-                        </a>
+                        </button>
 
-                        <!-- Default -->
-                        <a href="#" class="button">
+                        <button type="button" class="button button--border">
                             <span>Add To Cart</span>
-                        </a>
-
-                        <a href="#" class="button button--border">
-                            <span>Add To Cart</span>
-                        </a>
+                        </button>
 
                         <!-- Blue -->
-                        <a href="#" class="button button--blue button--min">
+                        <button type="button" class="button button--blue button--min">
                             <span>Add To Cart</span>
-                        </a>
+                        </button>
 
-                        <a href="#" class="button button--blue button--full">
+                        <button type="button" class="button button--blue button--full">
                             <span>Apply Filters (2)</span>
-                        </a>
+                        </button>
 
-                        <a href="#" class="button button--blue button--lg button--min">
+                        <button type="submit" class="button button--blue button--lg button--min">
                             <span>Subscribe</span>
-                        </a>
+                        </button>
 
                         <!-- Yellow (PayPal) -->
-                        <a href="#" class="button button--yellow button--min button--icon-only">
-                            <img src="@img/UI/product_cards/icons/paypal.svg" alt="Paypal">
-                        </a>
-                        <a href="#" class="button button--yellow button--min button--icon-only button--text-icon">
-                            <span>Checkout with</span> <img src="@img/UI/product_cards/icons/paypal.svg" alt="Paypal">
-                        </a>
-                        <a href="#" class="button button--yellow button--min button--icon-only button--text-icon-mini">
-                            <span>Checkout with</span> <img src="@img/UI/product_cards/icons/paypal.svg" alt="Paypal">
-                        </a>
+                        <button type="button" class="button button--yellow button--min button--icon-only"
+                            aria-label="Pay with PayPal">
+                            <img src="@img/UI/product_cards/icons/paypal.svg" alt="">
+                        </button>
+                        <button type="button"
+                            class="button button--yellow button--min button--icon-only button--text-icon">
+                            <span>Checkout with</span>
+                            <span class="sr-only">PayPal</span>
+                            <img src="@img/UI/product_cards/icons/paypal.svg" alt="">
+                        </button>
+                        <button type="button"
+                            class="button button--yellow button--min button--icon-only button--text-icon-mini">
+                            <span>Checkout with</span>
+                            <span class="sr-only">PayPal</span>
+                            <img src="@img/UI/product_cards/icons/paypal.svg" alt="">
+                        </button>
                     </div>
                 </div>
                 <!--Frame and block -->
@@ -104,10 +106,10 @@
                                 <span class="product-card__check-in-stock">check availability</span>
                                 <div class="product-card__icons">
                                     <button class="product-card__icon" aria-label="Like this product">
-                                        <img src="@img/UI/product_cards/icons/heart.svg" alt="icon">
+                                        <img src="@img/UI/product_cards/icons/heart.svg" alt="">
                                     </button>
                                     <a href="#" class="product-card__icon" aria-label="See statistics">
-                                        <img src="@img/UI/product_cards/icons/stat.svg" alt="icon">
+                                        <img src="@img/UI/product_cards/icons/stat.svg" alt="">
                                     </a>
                                 </div>
                                 <a href="#" class="product-card__image">
@@ -543,53 +545,75 @@
                         <article class="mini-cart mini-cart--frame">
                             <div class="mini-cart__section">
                                 <div class="mini-cart__title-count">
-                                    <h1 class="mini-cart__title">My Cart</h1>
+                                    <h3 class="mini-cart__title">My Cart</h3>
                                     <div class="mini-cart__count">
                                         <span class="mini-cart__count-number">2</span>
                                         <span class="mini-cart__count-text">items in cart</span>
                                     </div>
                                 </div>
-                                <a href="#" class="mini-cart__button button button--border">
+                                <a href="#" class="mini-cart__button button button--border button--full">
                                     <span>View or Edit Your Cart</span>
                                 </a>
                             </div>
                             <div class="mini-cart__section">
                                 <div class="mini-cart__product">
                                     <div class="mini-cart__product-count"><span>1</span>x</div>
-                                    <div class="mini-cart__product-image"><img src="@img/UI/mini-cart_1.jpg"
-                                            alt="Image"></div>
+                                    <div class="mini-cart__product-image">
+                                        <img src="@img/UI/mini-cart/mini-cart_1.jpg" alt="Image">
+                                    </div>
                                     <h4 class="mini-cart__product-title product-title">
                                         <a href="#" class="product-title__link">
                                             EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
                                         </a>
                                     </h4>
-                                    <div class="mini-cart__product">
-                                        <div class="mini-cart__product-icons">
-                                            <div class="mini-cart__product-icon"><img src="@img/UI/icons/edit.svg"
-                                                    alt="Image"></div>
-                                            <div class="mini-cart__product-icon"><img src="@img/UI/icons/close.svg"
-                                                    alt="Image"></div>
-                                        </div>
+                                    <div class="mini-cart__product-buttons">
+                                        <button type="button" aria-label="Edit product quantity"
+                                            class="mini-cart__product-button"><img src="@img/UI/icons/edit.svg"
+                                                alt=""></button>
+                                        <button type="button" aria-label="Remove product from the cart"
+                                            class="mini-cart__product-button"><img src="@img/UI/icons/close.svg"
+                                                alt=""></button>
+                                    </div>
+                                </div>
+                                <div class="mini-cart__product">
+                                    <div class="mini-cart__product-count"><span>1</span>x</div>
+                                    <div class="mini-cart__product-image">
+                                        <img src="@img/UI/mini-cart/mini-cart_1.jpg" alt="Image">
+                                    </div>
+                                    <h4 class="mini-cart__product-title product-title">
+                                        <a href="#" class="product-title__link">
+                                            EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+                                        </a>
+                                    </h4>
+                                    <div class="mini-cart__product-buttons">
+                                        <button type="button" aria-label="Edit product quantity"
+                                            class="mini-cart__product-button"><img src="@img/UI/icons/edit.svg"
+                                                alt=""></button>
+                                        <button type="button" aria-label="Remove product from the cart"
+                                            class="mini-cart__product-button"><img src="@img/UI/icons/close.svg"
+                                                alt=""></button>
                                     </div>
                                 </div>
                             </div>
                             <div class="mini-cart__section">
                                 <div class="mini-cart__subtotal">
                                     <div class="mini-cart__subtotal-amount">
-                                        Subtotal:<span>$499.00</span>
+                                        Subtotal: <span>$499.00</span>
                                     </div>
                                     <div class="mini-cart__subtotal-buttons">
-                                        <a href="#" class="button button--blue button--min">
+                                        <button type="button"
+                                            class="button button--blue button--min button--text-icon-mini  button--full">
                                             <span>Add To Cart</span>
-                                        </a> <a href="#"
-                                            class="button button--yellow button--min button--icon-only button--text-icon-mini">
-                                            <span>Checkout with</span> <img src="@img/UI/product_cards/icons/paypal.svg"
-                                                alt="Paypal">
-                                        </a>
+                                        </button>
+                                        <button type="button"
+                                            class="button button--yellow button--min button--icon-only button--text-icon-mini  button--full">
+                                            <span>Checkout with</span>
+                                            <span class="sr-only">PayPal</span>
+                                            <img src="@img/UI/product_cards/icons/paypal.svg" alt="">
+                                        </button>
                                     </div>
                                 </div>
                             </div>
-                            <div class="mini-cart__section"></div>
                         </article>
                     </div>
                 </div>
