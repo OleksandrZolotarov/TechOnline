@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>UI</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20260704233652">
+	<link rel="shortcut icon" href="favicon.ico">
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+	<div class="wrapper">
+		<main class="common">
+			<div class="common__container">
+				<div class="common__heading">
+					<h1 class="common__title">UI page</h1>
+					<div class="common__heading-description description">
+						<p>This page is for showing project titles,buttons,forms,components</p>
+					</div>
+				</div>
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Typography</h2>
+						<div class="common__title-block-description description">
+							<p>This section shows titles,paragraphs,text</p>
+						</div>
+					</div>
+					<div class="title-block">
+					</div>
+				</div>
+
+				<!-- BUTTONS==================================================================================================== -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Buttons and links</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains buttons,links and common blocks with them</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<!-- Cart buttons -->
+						<button type="button" class="button button--border button--cart button--hidden">
+							<span>Add To Cart</span>
+						</button>
+
+						<button type="button" class="button button--border button--cart button--visible">
+							<span>Add To Cart</span>
+						</button>
+
+						<button type="button" class="button button--border">
+							<span>Add To Cart</span>
+						</button>
+
+						<!-- Blue -->
+						<button type="button" class="button button--blue button--min">
+							<span>Add To Cart</span>
+						</button>
+
+						<button type="button" class="button button--blue button--full">
+							<span>Apply Filters (2)</span>
+						</button>
+
+						<button type="submit" class="button button--blue button--lg button--min">
+							<span>Subscribe</span>
+						</button>
+
+						<!-- Yellow (PayPal) -->
+						<button type="button" class="button button--yellow button--min button--icon-only" aria-label="Pay with PayPal">
+							<img src="img/UI/product_cards/icons/paypal.svg" alt="">
+						</button>
+						<button type="button" class="button button--yellow button--min button--icon-only button--text-icon">
+							<span>Checkout with</span>
+							<span class="sr-only">PayPal</span>
+							<img src="img/UI/product_cards/icons/paypal.svg" alt="">
+						</button>
+						<button type="button" class="button button--yellow button--min button--icon-only button--text-icon-mini">
+							<span>Checkout with</span>
+							<span class="sr-only">PayPal</span>
+							<img src="img/UI/product_cards/icons/paypal.svg" alt="">
+						</button>
+					</div>
+				</div>
+				<!--Frame and block -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Frame and block</h2>
+					</div>
+					<div class="common__block-content">
+						<div class="frame"></div>
+					</div>
+				</div>
+				<!--CARDS ===================================================================== -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle common__subtitle--font-weight">Cards</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains cards and their components</p>
+						</div>
+					</div>
+					<!--  CARDS
+                BLOCK======================================================================================================================================================== -->
+
+					<div class="common__block-content">
+						<div class="product-cards">
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<!-- <del class="product-card__body-price-discounted">$499</del> -->
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+							<article class="product-card">
+								<span class="product-card__in-stock">in stock</span>
+								<span class="product-card__check-in-stock">check availability</span>
+								<div class="product-card__icons">
+									<button class="product-card__icon" aria-label="Like this product">
+										<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+									</button>
+									<a href="#" class="product-card__icon" aria-label="See statistics">
+										<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+									</a>
+								</div>
+								<a href="#" class="product-card__image">
+									<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+									<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+								</a>
+								<div class="product-card__body">
+									<div class="product-card__body-rating-review">
+										<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+										</div>
+										<div class="product-card__body-review">Reviews (4)</div>
+									</div>
+									<h4 class="product-card__body-title product-title">
+										<a href="product.html" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="product-card__body-price-discount">
+										<del class="product-card__body-price-discounted">$499</del>
+										<span class="product-card__body-price">$499</span>
+									</div>
+									<div class="product-card__actions">
+										<button class="button button--border button--cart">
+											<span>Add To Cart</span>
+										</button>
+									</div>
+								</div>
+							</article>
+						</div>
+					</div>
+					<!-- PRODUCT TITLE -->
+					<div class="common__block">
+						<div class="common__block-heading">
+							<h2 class="common__subtitle">Product title</h2>
+							<div class="common__title-block-description description">
+								<p>This section contains product title used in the product cards and the cart</p>
+							</div>
+						</div>
+						<div class="common__block-content">
+							<h4 class="product-card__body-title product-title">
+								<a href="product.html" class="product-title__link">
+									EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+								</a>
+							</h4>
+						</div>
+					</div>
+				</div>
+				<!-- STAR RATINGS========================================================================================= -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Star rating</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains star rating</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<div class="rating" data-rating data-rating-value="5">
+						</div>
+					</div>
+				</div>
+				<!-- -LISTS===================================================================== -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Lists</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains lists</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<ul class="-list">
+							<li class="-list__item"></li>
+							<li class="-list__item"></li>
+							<li class="-list__item"></li>
+							<li class="-list__item"></li>
+							<li class="-list__item"></li>
+							<li class="-list__item"></li>
+						</ul>
+					</div>
+
+				</div>
+				<!-- ACCOUNT -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Account block</h2>
+					</div>
+					<div class="common__block-content">
+						<div class="account account--frame">
+							<ul class="account__list">
+								<li class="account__list-item"><a href="#">My Account</a></li>
+								<li class="account__list-item"><a href="#">My Wish List<span>(0)</span></a></li>
+								<li class="account__list-item"><a href="#">Compare<span>(0)</span></a></li>
+								<li class="account__list-item"><button type="button" aria-label="Create an Account" data-popup="#popup-create-account">Create an Account</button></li>
+								<li class="account__list-item"><button type="button" aria-label="Sign In" data-popup="#popup-sign-in">Sign In</button></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<!-- -SHOP INFO===================================================================== -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Shop info</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains "Shop info" block</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<div data-spollers class="spollers spollers--shop-info">
+							<details class="spollers__item">
+								<summary class="spollers__title">
+									<span>Mon-Thu:</span> 9:00 AM - 5:30 PM
+								</summary>
+								<div class="spollers__body spollers__body--frame">
+									<div class="shop-info">
+										<div class="shop-info__top">
+											<div class="shop-info__icon">
+												<img src="img/UI/icons/time.svg" alt="Icon">
+											</div>
+											<div class="shop-info__top-wrap">
+												<div class="shop-info__text shop-info__text--fsize">
+													We are open:
+												</div>
+												<ul class="shop-info__list">
+													<li class="shop-info__list-item">
+														<span>Mon-Thu:</span> 9:00 AM -
+														5:30 PM
+													</li>
+													<li class="shop-info__list-item">
+														<span>Fr:</span> 9:00 AM - 6:00
+														PM
+													</li>
+													<li class="shop-info__list-item">
+														<span>Sat:</span> 11:00 AM -
+														5:00
+														PM
+													</li>
+												</ul>
+											</div>
+										</div>
+										<div class="shop-info__middle">
+											<div class="shop-info__icon">
+												<img src="img/UI/icons/location.svg" alt="Icon">
+											</div>
+											<div class="shop-info__text">Address: 1234 Street
+												Adress, City Address,
+												1234
+											</div>
+										</div>
+										<ul class="shop-info__bottom">
+											<li class="shop-info__text">Phone:
+												<a href="tel:+0012345678">(00) 1234
+													5678</a>
+											</li>
+											<li class="shop-info__text">E-mail:
+												<a href="mailto:shop@email.com">shop@email.com</a>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</details>
+						</div>
+					</div>
+				</div>
+				<!-- MY CART======================================================================================================================================================== -->
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">My Cart</h2>
+						<div class="common__title-block-description description">
+							<p>This section contains "My Cart" block</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<article class="mini-cart mini-cart--frame">
+							<div class="mini-cart__section">
+								<div class="mini-cart__title-count">
+									<h3 class="mini-cart__title">My Cart</h3>
+									<div class="mini-cart__count">
+										<span class="mini-cart__count-number">2</span>
+										<span class="mini-cart__count-text">items in cart</span>
+									</div>
+								</div>
+								<a href="#" class="mini-cart__button button button--border button--full">
+									<span>View or Edit Your Cart</span>
+								</a>
+							</div>
+							<div class="mini-cart__section">
+								<div class="mini-cart__product">
+									<div class="mini-cart__product-count"><span>1</span>x</div>
+									<div class="mini-cart__product-image">
+										<img src="img/UI/mini-cart/mini-cart_1.webp" alt="Image">
+									</div>
+									<h4 class="mini-cart__product-title product-title">
+										<a href="#" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="mini-cart__product-buttons">
+										<button type="button" aria-label="Edit product quantity" class="mini-cart__product-button"><img src="img/UI/icons/edit.svg" alt="">
+										</button>
+										<button type="button" aria-label="Remove product from the cart" class="mini-cart__product-button mini-cart__product-button--close"><img src="img/UI/icons/close.svg" alt=""></button>
+									</div>
+								</div>
+								<div class="mini-cart__product">
+									<div class="mini-cart__product-count"><span>1</span>x</div>
+									<div class="mini-cart__product-image">
+										<img src="img/UI/mini-cart/mini-cart_1.webp" alt="Image">
+									</div>
+									<h4 class="mini-cart__product-title product-title">
+										<a href="#" class="product-title__link">
+											EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH All-In-On
+										</a>
+									</h4>
+									<div class="mini-cart__product-buttons">
+										<button type="button" aria-label="Edit product quantity" class="mini-cart__product-button"><img src="img/UI/icons/edit.svg" alt=""></button>
+										<button type="button" aria-label="Remove product from the cart" class="mini-cart__product-button mini-cart__product-button--close"><img src="img/UI/icons/close.svg" alt=""></button>
+									</div>
+								</div>
+							</div>
+							<div class="mini-cart__section">
+								<div class="mini-cart__subtotal">
+									<div class="mini-cart__subtotal-amount">
+										Subtotal: <span>$499.00</span>
+									</div>
+									<div class="mini-cart__subtotal-buttons">
+										<button type="button" class="button button--blue button--min button--text-icon-mini  button--full">
+											<span>Add To Cart</span>
+										</button>
+										<button type="button" class="button button--yellow button--min button--icon-only button--text-icon-mini  button--full">
+											<span>Checkout with</span>
+											<span class="sr-only">PayPal</span>
+											<img src="img/UI/product_cards/icons/paypal.svg" alt="">
+										</button>
+									</div>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="common__block">
+					<div class="common__block-heading">
+						<h2 class="common__subtitle">Hovered Menu</h2>
+						<div class="common__title-block-description">
+							<p>This section contains Hovered Menu block</p>
+						</div>
+					</div>
+					<div class="common__block-content">
+						<div class="header__menu men">
+							<button type="button" class="menu__icon icon-menu">
+								<span></span>
+							</button>
+							<nav class="menu__body">
+								<ul class="menu__list">
+									<li class="menu__item menu__item--has-mega">
+										<a href="#" class="menu__link">Laptops</a>
+										<div class="menu__mega mega-menu">
+											<div class="mega-menu__columns" data-mega-columns>
+												<!-- COLUMN 1 - Level 1 (always visible) -->
+												<div class="mega-menu__col is-active" data-col="1">
+													<ul class="mega-menu__list">
+														<li class="mega-menu__item" data-hover="col-2">
+															<a href="#" class="mega-menu__link">Everyday Use Notebooks</a>
+														</li>
+														<li class="mega-menu__item" data-hover="col-2">
+															<a href="#" class="mega-menu__link">MSI Workstation Series</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">MSI Prestige Series</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">Gaming Notebooks</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">Tablets And Pads</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">Netbooks</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">Infinity Gaming Notebooks</a>
+														</li>
+													</ul>
+												</div>
+												<!-- COLUMN 2 - Subcategories (appears on hover) -->
+												<div class="mega-menu__col" data-col="2" data-id="col-2">
+													<ul class="mega-menu__list">
+														<li class="mega-menu__item" data-hover="col-3">
+															<a href="#" class="mega-menu__link">MSI Workstation Series</a>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">MSI Prestige Series</a>
+														</li>
+													</ul>
+												</div>
+												<!-- COLUMN 3 - Sub-subcategories (appears on hover) -->
+												<div class="mega-menu__col" data-col="3" data-id="col-3">
+													<ul class="mega-menu__list">
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">MSI WS Series</a>
+															<span class="mega-menu__count">(12)</span>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">MSI WT Series</a>
+															<span class="mega-menu__count">(31)</span>
+														</li>
+														<li class="mega-menu__item">
+															<a href="#" class="mega-menu__link">MSI WE Series</a>
+															<span class="mega-menu__count">(7)</span>
+														</li>
+													</ul>
+												</div>
+											</div>
+											<div class="mega-menu__products">
+												<!-- Product cards -->
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<del class="product-card__body-price-discounted">$499</del>
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<!-- <del class="product-card__body-price-discounted">$499</del> -->
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<del class="product-card__body-price-discounted">$499</del>
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<!-- <del class="product-card__body-price-discounted">$499</del> -->
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<del class="product-card__body-price-discounted">$499</del>
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+												<article class="product-card">
+													<span class="product-card__in-stock">in stock</span>
+													<span class="product-card__check-in-stock">check availability</span>
+													<div class="product-card__icons">
+														<button class="product-card__icon" aria-label="Like this product">
+															<img src="img/UI/product_cards/icons/heart.svg" alt="icon">
+														</button>
+														<a href="#" class="product-card__icon" aria-label="See statistics">
+															<img src="img/UI/product_cards/icons/stat.svg" alt="icon">
+														</a>
+													</div>
+													<a href="#" class="product-card__image">
+														<img class="product-card__image-main" src="img/UI/product_cards/01.webp" alt="MSI Pro 16 Flex-036AU">
+														<img class="product-card__image-hover" src="img/UI/product_cards/03.webp" alt="MSI Pro 16 Flex-036AU">
+													</a>
+													<div class="product-card__body">
+														<div class="product-card__body-rating-review">
+															<div class="product-card__body-rating rating" data-rating data-rating-value="4.5">
+															</div>
+															<div class="product-card__body-review">Reviews (4)</div>
+														</div>
+														<h4 class="product-card__body-title product-title">
+															<a href="product.html" class="product-title__link">
+																EX DISPLAY : MSI Pro 16 Flex-036AU 15.6 MULTITOUCH
+																All-In-On
+															</a>
+														</h4>
+														<div class="product-card__body-price-discount">
+															<!-- <del class="product-card__body-price-discounted">$499</del> -->
+															<span class="product-card__body-price">$499</span>
+														</div>
+														<div class="product-card__actions">
+															<button class="button button--border button--cart">
+																<span>Add To Cart</span>
+															</button>
+														</div>
+													</div>
+												</article>
+											</div>
+										</div>
+									</li>
+								</ul>
+							</nav>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+	</div>
+	<script src="js/app.min.js?_v=20260704233652"></script>
+</body>
