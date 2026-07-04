@@ -1,7 +1,7 @@
 // Заголовки, загальні БЕМ блоки та інше...
 .common {
     background-color: #fff;
-    padding-bottom: toRem(100);
+    padding-bottom: toRem(300);
 
     &__container {
         margin-top: toRem(80);
@@ -143,7 +143,6 @@
 
 .button--yellow {
     background: $yellow;
-
     @media (any-hover: hover) {
         &:hover {
             background-color: #f1ee0af3;
@@ -231,13 +230,63 @@
 // CARDS
 
 .product-card {
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        bottom: toRem(-60); // высота блока Add To Cart
+        opacity: 0;
+        pointer-events: none;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.14);
+        z-index: 3;
+        transition: opacity 0.3s;
+    }
+
     background: rgba(255, 255, 255, 1);
     position: relative;
     padding-top: toRem(7);
     padding-bottom: toRem(10);
     @include adaptiveValue("padding-right", 25, 12);
     @include adaptiveValue("padding-left", 25, 12);
-    transition: box-shadow 0.3s;
+    &__actions {
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, 0);
+        top: 100%;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        background: rgba(255, 255, 255, 1);
+        opacity: 0;
+        visibility: hidden;
+        transition:
+            opacity 0.3s,
+            visibility 0.3s;
+    }
+    @media (any-hover: hover) {
+        &:hover {
+            &::after {
+                opacity: 1;
+            }
+            .product-card__image-main {
+                opacity: 0;
+            }
+
+            .product-card__image-hover {
+                opacity: 1;
+            }
+            .product-card__actions {
+                z-index: 3;
+                background: rgba(255, 255, 255, 1);
+                opacity: 1;
+                visibility: visible;
+            }
+            .product-card__icons {
+                opacity: 1;
+            }
+        }
+    }
+
     &__in-stock,
     &__check-in-stock {
         display: flex;
@@ -294,6 +343,7 @@
         }
     }
     &__image {
+        position: relative;
         aspect-ratio: 150 / 150;
         display: flex;
         align-content: center;
@@ -305,6 +355,15 @@
             object-fit: cover;
         }
     }
+    &__image-main {
+        transition: opacity 0.3s;
+    }
+    &__image-hover {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
     &__body {
         display: grid;
         gap: toRem(10);
@@ -315,10 +374,6 @@
         display: flex;
         gap: toRem(9);
         align-items: center;
-    }
-
-    &__body-rating {
-        line-height: 0.6;
     }
 
     &__body-review {
@@ -348,31 +403,8 @@
         @include adaptiveValue("font-size", 18, 14);
         font-weight: 600;
     }
-    &__actions {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        // position: absolute;
-        // left: 50%;
-        // transform: translate(-50%, 0);
-        // bottom: -10%;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-        z-index: 2;
-    }
-
-    @media (any-hover: hover) {
-        &:hover {
-            box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.14);
-            .product-card__icons {
-                opacity: 1;
-            }
-            .product-card__actions {
-                opacity: 1;
-            }
-        }
-    }
 }
+
 // PRODUCT TITLE
 .product-title {
     min-width: 0;
@@ -447,23 +479,22 @@
 }
 
 .shop-info {
-    &__body {
-        > * {
-            padding: toRem(20) 0;
-        }
-        > *:not(:last-child) {
-            position: relative;
-            &::after {
-                content: "";
-                position: absolute;
-                bottom: 0;
-                left: toRem(-20);
-                width: calc(100% + toRem(40));
-                height: toRem(1);
-                background-color: rgba(202, 205, 216, 1);
-            }
+    > * {
+        padding: toRem(20) 0;
+    }
+    > *:not(:last-child) {
+        position: relative;
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: toRem(-20);
+            width: calc(100% + toRem(40));
+            height: toRem(1);
+            background-color: rgba(202, 205, 216, 1);
         }
     }
+
     &__icon {
         flex: 0 0 toRem(25);
         width: toRem(25);
@@ -564,7 +595,6 @@
         align-items: center;
         justify-content: space-between;
         column-gap: toRem(7);
-        content: "";
         &::after {
             content: "";
             position: absolute;
@@ -624,5 +654,364 @@
     &__subtotal-buttons {
         display: grid;
         gap: toRem(7);
+    }
+}
+
+//MEGA-MENU========================================================================================================================================================
+.header {
+    &__menu {
+        position: relative;
+    }
+}
+.menu {
+    &__icon {
+    }
+
+    &__body {
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: toRem(30);
+        @media (max-width: $mobile) {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0;
+        }
+    }
+
+    &__item {
+        position: relative;
+        @media (max-width: $mobile) {
+            border-bottom: 1px solid rgba(202, 205, 216, 0.3);
+        }
+    }
+
+    &__item--has-mega {
+        position: static;
+        @media (any-hover: hover) {
+            &:hover {
+                .menu__mega {
+                    opacity: 1;
+                    visibility: visible;
+                    pointer-events: auto;
+                }
+            }
+        }
+    }
+
+    &__link {
+        display: inline-flex;
+        align-items: center;
+        gap: toRem(5);
+        font-weight: 500;
+        font-size: toRem(14);
+        line-height: 1.4;
+        transition: color $base_transition;
+        padding: toRem(10) 0;
+        @include text-hover;
+        @media (max-width: $mobile) {
+            padding: toRem(15) 0;
+            font-size: toRem(16);
+            width: 100%;
+        }
+    }
+
+    &__mega {
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 100%;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition:
+            opacity 0.3s,
+            visibility 0.3s;
+        z-index: 100;
+
+        @media (max-width: $mobile) {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            display: none;
+            .menu-open & {
+                display: block;
+            }
+        }
+    }
+}
+.icon-menu {
+    display: none;
+    @media (max-width: $mobile) {
+        display: block;
+        position: relative;
+        width: toRem(30);
+        height: toRem(18);
+        z-index: 5;
+        @media (any-hover: none) {
+            cursor: default;
+        }
+        span,
+        &::before,
+        &::after {
+            content: "";
+            transition: all 0.3s ease 0s;
+            right: 0;
+            position: absolute;
+            width: 100%;
+            height: toRem(2);
+            background-color: #000;
+        }
+        &::before {
+            top: 0;
+        }
+        &::after {
+            bottom: 0;
+        }
+        span {
+            top: calc(50% - toRem(1));
+        }
+        .menu-open & {
+            span {
+                width: 0;
+            }
+            &::before,
+            &::after {
+            }
+            &::before {
+                top: calc(50% - toRem(1));
+                transform: rotate(-45deg);
+            }
+            &::after {
+                bottom: calc(50% - toRem(1));
+                transform: rotate(45deg);
+            }
+        }
+    }
+}
+.mega-menu {
+    background: #fff;
+    box-shadow: 0 toRem(5) toRem(25) rgba(0, 0, 0, 0.12);
+    border-top: 1px solid rgba(202, 205, 216, 0.4);
+    padding: toRem(25) toRem(30);
+    display: flex;
+    gap: toRem(5);
+    overflow: hidden;
+
+    &__columns {
+        display: flex;
+        gap: 0;
+        flex: 0 1 auto;
+        min-width: 0;
+        position: relative;
+        transition: gap 0.3s ease;
+    }
+
+    &__col {
+        flex: 0 0 0;
+        min-width: 0;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+            flex 0.35s ease,
+            opacity 0.35s ease,
+            visibility 0.35s ease,
+            min-width 0.35s ease;
+        border-right: 1px solid transparent;
+        white-space: nowrap;
+
+        &.is-active {
+            flex: 0 0 toRem(200);
+            min-width: toRem(200);
+            opacity: 1;
+            visibility: visible;
+            padding-right: toRem(25);
+            border-right-color: rgba(202, 205, 216, 0.4);
+        }
+
+        // First column always active
+        &[data-col="1"] {
+            flex: 0 0 toRem(200);
+            min-width: toRem(200);
+            opacity: 1;
+            visibility: visible;
+            padding-right: toRem(25);
+            border-right-color: rgba(202, 205, 216, 0.4);
+        }
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: toRem(8);
+        padding: toRem(6) toRem(10);
+        border-radius: toRem(4);
+        cursor: pointer;
+        transition: background-color $base_transition;
+
+        &:not(:last-child) {
+            margin-bottom: toRem(4);
+        }
+
+        @media (any-hover: hover) {
+            &:hover {
+                background-color: rgba(202, 205, 216, 0.15);
+            }
+        }
+
+        // Arrow icon via ::after for items with children
+        &[data-hover]::after {
+            content: "";
+            width: toRem(6);
+            height: toRem(10);
+            margin-left: auto;
+            flex-shrink: 0;
+            background: url("@img/UI/icons/apron-right.svg") no-repeat center / contain;
+        }
+    }
+
+    &__link {
+        font-size: toRem(13);
+        line-height: 1.5;
+        color: $mainColor;
+        white-space: nowrap;
+        transition: color $base_transition;
+
+        .mega-menu__item:hover & {
+            color: $grey;
+        }
+    }
+
+    &__count {
+        font-size: toRem(11);
+        color: $grey;
+        margin-left: auto;
+        white-space: nowrap;
+    }
+
+    &__products {
+        flex: 1 1 auto;
+        min-width: 0;
+        position: relative;
+        padding-left: toRem(25);
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(toRem(180), 1fr));
+        gap: toRem(12);
+        align-content: start;
+        transition: flex 0.35s ease;
+
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            padding: toRem(10);
+            box-shadow: none;
+            border: 1px solid rgba(202, 205, 216, 0.3);
+            border-radius: toRem(6);
+            min-height: 100%;
+
+            &__image {
+                aspect-ratio: 120 / 120;
+                max-width: toRem(120);
+                margin: 0 auto;
+                flex-shrink: 0;
+            }
+
+            &__body {
+                flex: 1 1 auto;
+                display: flex;
+                flex-direction: column;
+                gap: toRem(5);
+
+                .product-card__body-rating-review {
+                    margin-top: toRem(5);
+                }
+
+                .product-card__body-title {
+                    flex: 1 1 auto;
+                }
+
+                .product-card__body-price-discount {
+                    margin-top: auto;
+                }
+            }
+
+            &__body-price {
+                font-size: toRem(14);
+            }
+
+            &__body-price-discounted {
+                font-size: toRem(12);
+            }
+
+            &__actions {
+                display: none;
+            }
+        }
+    }
+
+    @media (max-width: $mobile) {
+        flex-direction: column;
+        padding: toRem(15);
+        box-shadow: none;
+        border: none;
+
+        &__columns {
+            flex-direction: column;
+            gap: toRem(5);
+        }
+
+        &__col {
+            flex: 0 0 auto;
+            min-width: auto;
+            opacity: 1;
+            visibility: visible;
+            overflow: visible;
+            border-right: none;
+            padding-right: 0;
+
+            &[data-col="1"] {
+                flex: 0 0 auto;
+                min-width: auto;
+                padding-right: 0;
+                border-right: none;
+            }
+
+            &.is-active {
+                flex: 0 0 auto;
+                min-width: auto;
+                padding-right: 0;
+                border-right: none;
+            }
+
+            // Hide deeper columns on mobile by default, toggle via click
+            &:not([data-col="1"]) {
+                display: none;
+
+                &.is-open {
+                    display: block;
+                }
+            }
+        }
+
+        &__link {
+            white-space: normal;
+        }
+
+        &__products {
+            display: none;
+            flex: 1 1 auto;
+            padding-left: 0;
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 }

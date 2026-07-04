@@ -1,9 +1,6 @@
-.shop-info {
-	// Блок зі спойлерами
-	&.spollers {
-		display: grid;
-		gap: 15px;
-	}
+.spollers {
+	display: grid;
+	gap: 15px;
 
 	// Спойлер
 	.spollers__item {
@@ -20,12 +17,11 @@
 		font-weight: 600;
 		background-color: black;
 		width: 100%;
-		cursor: default;
+		cursor: pointer;
 		text-align: left;
 		border: 1px solid #eee;
 		padding: toRem(8) toRem(15);
 		border-radius: toRem(5);
-		position: relative;
 		list-style: none;
 		&::marker,
 		&::-webkit-details-marker {
@@ -54,7 +50,7 @@
 		position: relative;
 		padding: 0 toRem(20);
 		@include adaptiveValue("top", 20, 10);
-		left: 0;
+		// left: 0;
 		// &::before {
 		// 	content: "";
 		// 	position: absolute;
@@ -65,4 +61,19 @@
 		// 	background: url("@img/UI/icons/decor.svg") 0 0 / 100% no-repeat;
 		// }
 	}
+	// &--shop-info {
+	// 	.spollers__title {
+	// 		// стили заголовка
+	// 	}
+
+	// 	.spollers__body {
+	// 		// стили контейнера
+	// 	}
+
+	// 	.shop-info {
+	// 		// Блок зі спойлерами
+	// 		&.spollers {
+	// 		}
+	// 	}
+	// }
 }
