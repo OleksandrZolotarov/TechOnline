@@ -2,9 +2,6 @@
 import { isMobile } from "./functions.js";
 // Підключення списку активних модулів
 import { flsModules } from "./modules.js";
-
-document.addEventListener("click", documentAction);
-
 /** Проверяет, пуста ли корзина, и переключает отображение блоков */
 // function checkIfCartIsEmpty() {
 //   const cartContainer = document.querySelector(".cart__body-cards");
@@ -25,6 +22,8 @@ document.addEventListener("click", documentAction);
 //     emptyMessage.style.display = "none";
 //   }
 // }
+document.addEventListener("click", documentAction);
+
 function documentAction(e) {
   const targetElement = e.target;
 
@@ -43,7 +42,9 @@ function documentAction(e) {
     const item = targetElement.closest(".mega-menu__item[data-hover]");
     const megaMenu = item.closest(".mega-menu");
     const targetId = item.dataset.hover;
-    const targetCol = megaMenu.querySelector(`.mega-menu__col[data-id="${targetId}"]`);
+    const targetCol = megaMenu.querySelector(
+      `.mega-menu__col[data-id="${targetId}"]`,
+    );
 
     if (targetCol && window.innerWidth <= 767.98) {
       e.preventDefault();
@@ -61,7 +62,10 @@ function documentAction(e) {
   }
 
   // Mega menu: close open columns when clicking outside
-  if (!targetElement.closest(".mega-menu") && !targetElement.closest(".menu__item--has-mega")) {
+  if (
+    !targetElement.closest(".mega-menu") &&
+    !targetElement.closest(".menu__item--has-mega")
+  ) {
     document.querySelectorAll(".mega-menu__col.is-open").forEach((el) => {
       el.classList.remove("is-open");
     });
@@ -104,15 +108,19 @@ function initMegaMenuColumns() {
         // If this item has a target column, activate it
         if (this.hasAttribute("data-hover")) {
           const targetId = this.dataset.hover;
-          const targetCol = menu.querySelector(`.mega-menu__col[data-id="${targetId}"]`);
+          const targetCol = menu.querySelector(
+            `.mega-menu__col[data-id="${targetId}"]`,
+          );
           if (targetCol) {
             targetCol.classList.add("is-active");
 
             // Deactivate same-level columns (different from target)
             const tLevel = targetCol.dataset.col;
-            columns.querySelectorAll(`.mega-menu__col[data-col="${tLevel}"]`).forEach((col) => {
-              if (col !== targetCol) col.classList.remove("is-active");
-            });
+            columns
+              .querySelectorAll(`.mega-menu__col[data-col="${tLevel}"]`)
+              .forEach((col) => {
+                if (col !== targetCol) col.classList.remove("is-active");
+              });
           }
         }
       });

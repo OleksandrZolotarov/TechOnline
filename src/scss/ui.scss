@@ -1,7 +1,7 @@
 // Заголовки, загальні БЕМ блоки та інше...
 .common {
     background-color: #fff;
-    padding-bottom: toRem(300);
+    padding-bottom: toRem(1000);
 
     &__container {
         margin-top: toRem(80);
@@ -796,8 +796,10 @@
     background: #fff;
     box-shadow: 0 toRem(5) toRem(25) rgba(0, 0, 0, 0.12);
     border-top: 1px solid rgba(202, 205, 216, 0.4);
-    padding: toRem(25) toRem(30);
+    // padding: toRem(25) toRem(30);
     display: flex;
+    // display: grid;
+    // grid-template-columns: 1fr 1fr;
     gap: toRem(5);
     overflow: hidden;
 
@@ -805,7 +807,7 @@
         display: flex;
         gap: 0;
         flex: 0 1 auto;
-        min-width: 0;
+        min-width: auto;
         position: relative;
         transition: gap 0.3s ease;
     }
@@ -825,21 +827,25 @@
         white-space: nowrap;
 
         &.is-active {
-            flex: 0 0 toRem(200);
-            min-width: toRem(200);
+            flex: 0 1 toRem(180);
+            min-width: toRem(180);
             opacity: 1;
             visibility: visible;
-            padding-right: toRem(25);
+            // padding-right: toRem(25);
             border-right-color: rgba(202, 205, 216, 0.4);
+            // &[data-col="3"] {
+            //     flex: 1 0 150px;
+            //     min-width: 150px;
+            // }
         }
 
         // First column always active
         &[data-col="1"] {
-            flex: 0 0 toRem(200);
+            flex: 1 0 toRem(200);
             min-width: toRem(200);
             opacity: 1;
             visibility: visible;
-            padding-right: toRem(25);
+            // padding-right: toRem(25);
             border-right-color: rgba(202, 205, 216, 0.4);
         }
     }
@@ -851,11 +857,12 @@
     }
 
     &__item {
-        display: flex;
-        align-items: center;
-        gap: toRem(8);
         padding: toRem(6) toRem(10);
         border-radius: toRem(4);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: toRem(8);
         cursor: pointer;
         transition: background-color $base_transition;
 
@@ -872,8 +879,8 @@
         // Arrow icon via ::after for items with children
         &[data-hover]::after {
             content: "";
-            width: toRem(6);
-            height: toRem(10);
+            width: toRem(4);
+            height: toRem(8);
             margin-left: auto;
             flex-shrink: 0;
             background: url("@img/UI/icons/apron-right.svg") no-repeat center / contain;
@@ -903,9 +910,9 @@
         flex: 1 1 auto;
         min-width: 0;
         position: relative;
-        padding-left: toRem(25);
+        // padding-left: toRem(25);
         display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(toRem(180), 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(toRem(150), 1fr));
         gap: toRem(12);
         align-content: start;
         transition: flex 0.35s ease;
@@ -915,8 +922,8 @@
             flex-direction: column;
             padding: toRem(10);
             box-shadow: none;
-            border: 1px solid rgba(202, 205, 216, 0.3);
-            border-radius: toRem(6);
+            // border: 1px solid rgba(202, 205, 216, 0.3);
+            // border-radius: toRem(6);
             min-height: 100%;
 
             &__image {
@@ -955,6 +962,9 @@
 
             &__actions {
                 display: none;
+            }
+            &::after {
+                bottom: 0;
             }
         }
     }
