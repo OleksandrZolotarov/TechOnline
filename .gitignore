@@ -5,13 +5,16 @@ node_modules/
 # Build
 dist/
 
-# Project folders (template)
+# Project folders
 phpmailer/
 flsStartTemplate/
 Source/
 
 # Nilux
 .nilux/
+# Nilux files
+nilux-ai-*.tgz
+NILUX.md
 
 # Configuration
 version.json
@@ -31,3 +34,5 @@ undefined
 # Operating system
 .DS_Store
 Thumbs.db
+
+
