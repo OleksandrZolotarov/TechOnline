@@ -2,22 +2,78 @@
 	// .tabs__navigation
 	&__navigation {
 		display: flex;
+		@include adaptiveValue("gap", 25, 18);
+		&:not(:last-child) {
+			@include adaptiveValue("margin-bottom", 25, 15);
+		}
 	}
 	// .tabs__title
 	&__title {
-		border: 1px solid #eee;
-		padding: toRem(10) toRem(15);
-		border-radius: toRem(5);
+		padding: toRem(10) toRem(3);
+		@include adaptiveValue("font-size", 16, 14);
+		font-weight: 600;
+		line-height: 1.4;
+		text-align: center;
+		color: rgba(131, 131, 131, 1);
+		position: relative;
 		&._tab-active {
-			border: 1px solid #000;
+			color: $mainColor;
+			&::after {
+				content: "";
+				position: absolute;
+				top: 100%;
+				left: 0;
+				width: 100%;
+				height: toRem(2);
+				background-color: blue;
+			}
 		}
 	}
 	// .tabs__content
 	&__content {
-		border: 1px solid #eee;
-		padding: toRem(10) toRem(15);
+		min-width: 0;
+		// border: 1px solid #eee;
+		// padding: toRem(10) toRem(15);
+		flex: 1 1 0%;
 	}
 	// .tabs__body
 	&__body {
 	}
 }
+// ## Debugging Excessive Width in `.tabs__content`
+
+// **Context**
+// Analysis of a layout issue where the `.tabs__content` element expands to an extreme width (approximately 33,554,432px), causing horizontal layout overflow. The element is a child of a flex container and contains a Swiper slider component.
+
+// **Diagnostics**
+// The investigation identified a conflict between the flexbox layout and the Swiper slider's dynamic width calculations.
+
+// | Element | Selector | Display | Computed Width | Flex Properties |
+// | :--- | :--- | :--- | :--- | :--- |
+// | **Parent** | `.tabs__static-content-wrapper` | `flex` | 1400px | N/A |
+// | **Sibling** | `.tabs__static` | `grid` | ~90px | `flex: 0 1 14.5rem` |
+// | **Target** | `.tabs__content` | `block` | **33,554,432px** | `flex: 0 1 auto` |
+// | **Child** | `.product-card__slider` | `block` | 33,554,432px | N/A (Swiper) |
+
+// **Actionable Findings**
+// *   **Flex Item Overflow:** `.tabs__content` acts as a flex item. By default, flex items have `min-width: auto`, allowing them to expand to the size of their content.
+// *   **Swiper Runaway Calculation:** The internal Swiper slider (`.product-card__slider`) attempts to calculate its width based on the available space. Without a constraint on the parent `.tabs__content`, the slider and the flex item enter a calculation loop that results in the maximum possible pixel width.
+// *   **Missing Constraints:** The parent container provides 1400px of space, but the target element does not inherit or respect this limit due to its lack of an explicit `min-width` or `flex-basis`.
+
+// **Code Fixes**
+// The following CSS changes are suggested to constrain the flex item and allow the slider to calculate its width correctly within the bounds of the parent container:
+
+// `````css
+// /* Recommended fix for the flex item */
+// .tabs__content {
+//   /* Prevent content from pushing width to intrinsic maximum */
+//   min-width: 0;
+
+//   /* Allow the element to fill remaining space in the 1400px container */
+//   flex: 1 1 0%;
+// }
+// `````
+
+// Applying `min-width: 0` is the standard resolution for flex items containing sliders or other elements with large intrinsic widths. You should also ensure the Swiper instance is initialized or updated after these layout constraints are applied.
+
+// *Note: The code fixes and findings above were identified on a live page in DevTools. When applying them to your codebase, please adapt them to your project's specific technical stack (e.g., Tailwind CSS classes, CSS modules, framework components) rather than applying them as literal CSS overrides.*

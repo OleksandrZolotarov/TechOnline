@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Project folders (template)
+phpmailer/
+flsStartTemplate/
+Source/
+
+# Nilux
+.nilux/
+
+# Configuration
+version.json
+
+# Temporary files
+undefined
+**/*.rar
+**/*.zip
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
