@@ -291,6 +291,9 @@
         box-shadow: 0 5px 15px rgba(0, 0, 0, 0.14);
         z-index: 3;
         transition: opacity 0.3s;
+        @media (max-width: $mobile) {
+            display: none;
+        }
     }
 
     background: rgba(255, 255, 255, 1);
@@ -311,6 +314,9 @@
         opacity: 0;
         visibility: hidden;
         transition: visibility 0.3s;
+        @media (max-width: $mobile) {
+            display: none;
+        }
     }
     @media (any-hover: hover) {
         &:hover {
@@ -460,12 +466,98 @@
     }
 
     &__body-price {
-        @include adaptiveValue("font-size", 18, 14);
+        @include adaptiveValue("font-size", 18, 15);
         font-weight: 600;
     }
 }
+//PRODUCT CARDS SLIDER========================================================================================================================================================
 
-// PRODUCT TITLE
+.product-card {
+    &__slider.swiper {
+        overflow: hidden;
+        padding-top: 15px;
+        margin-top: -15px;
+        padding-bottom: 65px;
+        margin-bottom: -65px;
+        @media (max-width: $mobileSmall) {
+            overflow: visible;
+        }
+    }
+
+    &__wrapper {
+    }
+
+    &__slide {
+    }
+
+    &__in-stock {
+    }
+
+    &__check-in-stock {
+    }
+
+    &__icons {
+    }
+
+    &__icon {
+    }
+
+    &__image-wrapper {
+    }
+
+    &__image {
+    }
+
+    &__image-main {
+    }
+
+    &__body {
+    }
+
+    &__body-rating-review {
+    }
+
+    &__body-rating {
+    }
+
+    &__body-review {
+    }
+
+    &__body-title {
+    }
+
+    &__body-price-discount {
+    }
+
+    &__body-price-discounted {
+    }
+
+    &__body-price {
+    }
+
+    &__actions {
+    }
+}
+.swiper {
+}
+.swiper-wrapper {
+}
+.swiper-slide {
+}
+.rating {
+}
+.product-title {
+    &__link {
+    }
+}
+.button {
+}
+.button--border {
+}
+.button--cart {
+}
+
+// PRODUCT TITLE//========================================================================================================================================================
 .product-title {
     min-width: 0;
     &__link {
@@ -475,7 +567,7 @@
         overflow: hidden;
         text-overflow: ellipsis;
         line-height: 1.55;
-        @include adaptiveValue("font-size", 13, 11);
+        font-size: toRem(13);
         letter-spacing: toRem(0);
         transition: color 0.3s;
         @include text-hover;
@@ -1218,11 +1310,19 @@
         display: flex;
         flex-wrap: nowrap;
         column-gap: toRem(1);
+        @media (max-width: $mobileSmall) {
+            flex-direction: column;
+            row-gap: toRem(13);
+            .tabs__static {
+                margin: 0 toRem(-15);
+                @include adaptiveValue("flex-basis", 100, 80);
+            }
+        }
     }
 
     &__static {
         position: relative;
-        @include adaptiveValue("flex-basis", 232, 190, 0, $containerWidth, 768);
+        @include adaptiveValue("flex-basis", 232, 140, 0, $containerWidth, 475);
         display: grid;
         @include adaptiveValue("padding-bottom", 30, 15);
         z-index: 2;
@@ -1261,10 +1361,9 @@
     &__static-link {
         color: $white;
         @include adaptiveValue("font-size", 13, 12);
-        font-weight: 400;
         line-height: 1.15;
-        letter-spacing: 0px;
         text-align: center;
+        @include underlineHover(reverse);
     }
 
     &__content {

@@ -1,13 +1,7 @@
 .swiper {
     overflow: hidden;
 }
-.product-card__slider.swiper {
-    overflow: hidden;
-    padding-top: 15px;
-    margin-top: -15px;
-    padding-bottom: 65px;
-    margin-bottom: -65px;
-}
+
 .swiper-initialized {
     touch-action: pan-y;
 }

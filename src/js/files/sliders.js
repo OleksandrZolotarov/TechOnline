@@ -40,7 +40,7 @@ function initSliders() {
       observeParents: true,
       slidesPerView: 5,
       spaceBetween: 0.5,
-      autoHeight: true,
+      // autoHeight: true,
       speed: 800,
 
       //touchRatio: 0,
@@ -82,16 +82,16 @@ function initSliders() {
       breakpoints: {
         1268: { enabled: false },
         320: {
-          slidesPerView: 1.1,
+          slidesPerView: 1.5,
           spaceBetween: 0.5,
           // autoHeight: true,
         },
         480: {
-          slidesPerView: 1.5,
+          slidesPerView: 1.7,
           spaceBetween: 0.5,
         },
         640: {
-          slidesPerView: 1.6,
+          slidesPerView: 2.3,
           spaceBetween: 0.5,
           // autoHeight: true,
         },

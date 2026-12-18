@@ -2,6 +2,7 @@
 	// .tabs__navigation
 	&__navigation {
 		display: flex;
+		flex-wrap: wrap;
 		@include adaptiveValue("gap", 25, 18);
 		&:not(:last-child) {
 			@include adaptiveValue("margin-bottom", 25, 15);

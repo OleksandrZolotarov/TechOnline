@@ -29,15 +29,15 @@
 		}
 		&::after {
 			content: "";
-			flex: 0 0 toRem(15);
-			width: toRem(15);
-			height: toRem(15);
-			background: url("@img/UI/icons/apron.svg") 0 0 /100% no-repeat;
+			flex: 0 0 toRem(8);
+			width: toRem(8);
+			height: toRem(8);
+			background: url("@img/icons/apron.svg") 0 0 /100% no-repeat;
 			transition: transform 0.3s;
 		}
 		&._spoller-active {
 			&::after {
-				transform: translate(0px, -1px) rotate(180deg);
+				transform: translate(0px, -3px) rotate(180deg);
 			}
 		}
 		span {

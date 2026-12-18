@@ -179,7 +179,7 @@ $responsiveType: 1;
 @mixin underlineHover($revers: false) {
 	text-decoration: underline;
 	text-decoration-thickness: toRem(2);
-	text-underline-offset: toRem(3);
+	text-underline-offset: toRem(1);
 	text-decoration-skip-ink: none;
 	@if ($revers) {
 		text-decoration-color: initial;
