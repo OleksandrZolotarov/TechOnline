@@ -475,10 +475,10 @@
 .product-card {
     &__slider.swiper {
         overflow: hidden;
-        padding-top: 15px;
-        margin-top: -15px;
-        padding-bottom: 65px;
-        margin-bottom: -65px;
+        padding-top: toRem(15);
+        margin-top: toRem(-15);
+        padding-bottom: toRem(80);
+        margin-bottom: toRem(-80);
         @media (max-width: $mobileSmall) {
             overflow: visible;
         }
