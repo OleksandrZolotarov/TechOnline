@@ -557,6 +557,67 @@
 .button--cart {
 }
 
+//HERO SLIDER========================================================================================================================================================
+.hero {
+    &__container {
+    }
+
+    &__slider {
+        position: relative;
+    }
+
+    &__slider-wrapper {
+    }
+
+    &__slide {
+    }
+
+    &__image {
+        aspect-ratio: 1400 / 330;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+    &__slider-button-wrapper {
+        pointer-events: none;
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translate(0, -50%);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__slider-button-prev {
+        background: url("@img/hero/slider-apron-left.svg") 40% 50% / 30% 50% no-repeat;
+        border-radius: 0px toRem(30) toRem(30) 0px;
+    }
+    &__slider-button-next {
+        background: url("@img/hero/slider-apron-right.svg") 60% 50% / 30% 50% no-repeat;
+        border-radius: toRem(30) 0px 0px toRem(30);
+    }
+    &__slider-button-prev,
+    &__slider-button-next {
+        pointer-events: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include adaptiveValue("flex-basis", 36, 12);
+        @include adaptiveValue("width", 36, 12);
+        @include adaptiveValue("height", 48, 15);
+        background-color: rgba(37, 41, 49, 0.75);
+    }
+
+    &__slider-button-prev.swiper-button-disabled,
+    &__slider-button-next.swiper-button-disabled {
+        cursor: auto;
+        background-color: transparent;
+    }
+}
 // PRODUCT TITLE//========================================================================================================================================================
 .product-title {
     min-width: 0;

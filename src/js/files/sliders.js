@@ -8,7 +8,7 @@
 // При необхідності підключаємо додаткові модулі слайдера, вказуючи їх у {} через кому
 // Приклад: { Navigation, Autoplay }
 import Swiper from "swiper";
-import { Navigation } from "swiper/modules";
+import { Navigation, Pagination } from "swiper/modules";
 /*
 Основні модулі слайдера:
 Navigation, Pagination, Autoplay, 
@@ -103,6 +103,86 @@ function initSliders() {
           slidesPerView: 3.5,
           spaceBetween: 0.5,
         },
+      },
+
+      // Події
+      on: {},
+    });
+  }
+  if (document.querySelector(".swiper")) {
+    // Вказуємо клас потрібного слайдера
+    // Створюємо слайдер
+    new Swiper(".hero__slider", {
+      // Вказуємо склас потрібного слайдера
+      // Підключаємо модулі слайдера
+      // для конкретного випадку
+      modules: [Navigation],
+      observer: true,
+      observeParents: true,
+      slidesPerView: 1,
+      spaceBetween: 10,
+      // autoHeight: true,
+      speed: 800,
+
+      //touchRatio: 0,
+      //simulateTouch: false,
+      // loop: true,
+      //preloadImages: false,
+      //lazy: true,
+
+      /*
+			// Ефекти
+			effect: 'fade',
+			autoplay: {
+				delay: 3000,
+				disableOnInteraction: false,
+			},
+			*/
+
+      // Пагінація
+
+      // pagination: {
+      // 	el: '.swiper-pagination',
+      // 	clickable: true,
+      // },
+
+      // Скроллбар
+      /*
+			scrollbar: {
+				el: '.swiper-scrollbar',
+				draggable: true,
+			},
+			*/
+
+      // Кнопки "вліво/вправо"
+      navigation: {
+        prevEl: ".hero__slider-button-prev",
+        nextEl: ".hero__slider-button-next",
+      },
+      breakpoints: {
+        //   1268: { enabled: false },
+        //   320: {
+        //     slidesPerView: 1.5,
+        //     spaceBetween: 0.5,
+        //     // autoHeight: true,
+        //   },
+        480: {
+          // slidesPerView: 1.7,
+          spaceBetween: 10,
+        },
+        //   640: {
+        //     slidesPerView: 2.3,
+        //     spaceBetween: 0.5,
+        //     // autoHeight: true,
+        //   },
+        //   768: {
+        //     slidesPerView: 2.5,
+        //     spaceBetween: 0.5,
+        //   },
+        //   992: {
+        //     slidesPerView: 3.5,
+        //     spaceBetween: 0.5,
+        //   },
       },
 
       // Події
